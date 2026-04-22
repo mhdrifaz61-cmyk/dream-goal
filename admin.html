@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Admin</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="admin.css">
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js"></script>
+</head>
+
+<body>
+
+<button class="upload-btn" onclick="openUpload()">⬆</button>
+
+<div class="top-bar">
+    <button class="reset-btn" onclick="resetKey()">🔁</button>
+</div>
+
+<div class="container">
+    <h1 class="title">THE DREAM GOAL</h1>
+    <p class="name">MHD RINAS</p>
+</div>
+
+<!-- Upload -->
+<div class="popup" id="uploadPopup">
+    <div class="popup-box">
+        <h3>Upload</h3>
+        <input type="file" id="fileInput"><br>
+        <input type="text" id="grade" placeholder="Grade"><br>
+        <input type="text" id="subject" placeholder="Subject"><br>
+        <input type="text" id="year" placeholder="Year"><br>
+        <input type="text" id="desc" placeholder="Description"><br>
+        <button onclick="saveFile()">Upload</button>
+        <button onclick="closeUpload()">Cancel</button>
+    </div>
+</div>
+
+<!-- Delete -->
+<div class="popup" id="deletePopup">
+    <div class="popup-box">
+        <h3 style="color:#00f0ff;">Confirm Delete?</h3>
+        <button onclick="confirmDelete()">Yes</button>
+        <button onclick="cancelDelete()">Cancel</button>
+    </div>
+</div>
+
+<!-- Reset Key -->
+<div class="popup" id="resetPopup">
+    <div class="popup-box">
+        <h3 id="resetTitle">Enter Old Key</h3>
+        <input type="password" id="resetInput"><br>
+        <button onclick="confirmReset()">OK</button>
+        <button onclick="closeReset()">Cancel</button>
+    </div>
+</div>
+
+<div class="file-list" id="fileList"></div>
+<div id="notify"></div>
+
+<script src="admin.js"></script>
+</body>
+</html>

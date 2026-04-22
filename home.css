@@ -1,0 +1,97 @@
+*{margin:0;padding:0;box-sizing:border-box;}
+
+body{
+    background:#000;
+    color:#fff;
+    height:100vh;
+    font-family:'Orbitron',sans-serif;
+    overflow:hidden;
+}
+
+/* particles */
+#particles{
+    position:fixed;
+    width:100%;
+    height:100%;
+    z-index:-1;
+}
+
+/* top */
+.top-bar{
+    position:absolute;
+    top:15px;
+    left:15px;
+    right:15px;
+    display:flex;
+    justify-content:space-between;
+}
+
+.nav-buttons{display:flex;gap:10px;}
+
+.nav-btn,.toggle-btn,.reset-btn{
+    border:1px solid #00f0ff;
+    background:transparent;
+    color:#00f0ff;
+    padding:6px 12px;
+    border-radius:20px;
+    cursor:pointer;
+}
+
+.nav-btn:hover,.toggle-btn:hover,.reset-btn:hover{
+    background:#00f0ff;
+    color:#000;
+}
+
+/* center */
+.container{
+    position:absolute;
+    top:35%;
+    width:100%;
+    text-align:center;
+}
+
+.title{
+    font-size:2.5rem;
+    animation:glow 2s infinite alternate;
+}
+
+.name{color:#aaa;}
+
+@keyframes glow{
+    from{text-shadow:0 0 10px #00f0ff;}
+    to{text-shadow:0 0 25px #0066ff;}
+}
+
+/* popup */
+.popup{
+    display:none;
+    position:fixed;
+    width:100%;
+    height:100%;
+    background:rgba(0,0,0,0.7);
+    justify-content:center;
+    align-items:center;
+}
+
+.popup-box{
+    background:#001f2f;
+    padding:20px;
+    border-radius:10px;
+    text-align:center;
+}
+
+.popup-box input{
+    padding:8px;
+    margin-top:10px;
+    background:#000;
+    border:1px solid #00f0ff;
+    color:#00f0ff;
+}
+
+/* notify */
+#notify{
+    position:fixed;
+    bottom:20px;
+    right:20px;
+    color:#00f0ff;
+}
